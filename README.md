@@ -12,19 +12,23 @@ Caso prefira testar o aplicativo sem compilar o código-fonte, uma versão execu
 
 Funcionalidades
 🎮 Dashboard
+
 Escolha um preset de resolução ou informe uma resolução personalizada.
 Inicie ou pare o monitoramento.
 Acompanhe o estado do Valorant em tempo real.
 Quando o jogo fecha, a resolução original é restaurada automaticamente.
 O monitoramento continua aguardando a próxima partida.
 Ao parar o monitoramento ou sair do aplicativo, a resolução original também é restaurada.
+
 🖥️ Monitores
 Selecione o monitor utilizado pelo aplicativo.
 Atualize a lista de monitores conectados.
 Página dedicada e separada do Dashboard.
+
 📐 Perfis de Resolução
 Salve resoluções personalizadas.
 As seis resoluções mais recentes ficam disponíveis no seletor junto aos presets.
+
 🎯 Miras
 Salve múltiplos perfis de mira.
 Associe nome, código e imagem de referência.
@@ -32,6 +36,7 @@ Carregue, copie ou exclua perfis individualmente.
 Cole imagens diretamente utilizando Ctrl + V.
 Utilize os botões Colar imagem e Remover imagem.
 Após salvar uma mira, o formulário fica pronto para cadastrar outra.
+
 ⚙️ Configurações e Bandeja
 Inicialização automática com o Windows.
 Opção para iniciar minimizado.
@@ -40,11 +45,13 @@ Possibilidade de abrir, iniciar/parar monitoramento e sair.
 Ao fechar pelo botão X, escolha entre:
 Manter na bandeja.
 Encerrar completamente o aplicativo.
+
 🛠️ Dispositivos
 Consulta dispositivos da categoria Monitores.
 Permite solicitar desativação ou reativação manual.
 Requer privilégios de administrador.
 Pode interromper temporariamente a imagem do monitor.
+
 ❤️ Sobre
 Informações do desenvolvedor.
 Informações da versão.
