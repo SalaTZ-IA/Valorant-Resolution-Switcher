@@ -1,130 +1,209 @@
-# Valorant Resolution Switcher
+Valorant Resolution Switcher
+Aplicativo desktop para Windows, desenvolvido em WPF (.NET 8).
 
-Aplicativo desktop para Windows, desenvolvido em WPF (.NET 8). Ele monitora o
-processo `VALORANT-Win64-Shipping.exe` e aplica a resolução escolhida ao monitor
-selecionado. A resolução original é restaurada ao parar o monitoramento ou sair
-do aplicativo. Se o aplicativo for encerrado inesperadamente, a resolução
-original pendente será recuperada na próxima abertura.
+O Valorant Resolution Switcher monitora o processo VALORANT-Win64-Shipping.exe e aplica automaticamente a resolução escolhida ao monitor selecionado. A resolução original é restaurada ao parar o monitoramento, fechar o jogo ou encerrar o aplicativo.
 
-## Funcionalidades
+Ideal para jogadores que utilizam monitores ultrawide ou resoluções esticadas e desejam evitar alterações manuais a cada partida.
 
-- **Dashboard:** escolha um preset ou informe uma resolução personalizada, inicie
-  ou pare o monitoramento e acompanhe o estado do Valorant em tempo real. Quando
-  o jogo fecha, a resolução original é restaurada e o monitoramento continua
-  aguardando a próxima partida. Ao parar o monitoramento ou sair do aplicativo,
-  a resolução original também é restaurada.
-- **Monitores:** selecione a tela usada pelo aplicativo e atualize a lista de
-  monitores conectados. Esta página é separada do Dashboard.
-- **Perfis de resolução:** salve resoluções personalizadas; as seis mais recentes
-  ficam disponíveis no seletor junto dos presets.
-- **Miras:** salve vários códigos com nome e imagem de referência, carregue,
-  copie ou exclua cada perfil individualmente. Para adicionar uma imagem, copie-a
-  e cole com **Ctrl+V** na prévia ou use **Colar imagem**; **Remover imagem**
-  limpa a prévia. O código e a imagem ficam salvos junto ao perfil. Após salvar
-  uma mira nova, o formulário fica pronto para adicionar outra.
-- **Configurações e bandeja:** inicie com o Windows, escolha se a inicialização
-  automática abre minimizada e use o menu da bandeja para abrir ou controlar o
-  monitoramento. Ao fechar, escolha manter o app na bandeja ou sair.
-- **Dispositivos:** consulte dispositivos da categoria Monitores e, se
-  necessário, solicite desativação ou reativação manual. Essas ações exigem
-  privilégios de administrador e podem interromper a imagem.
-- **Sobre:** veja os créditos do desenvolvedor e o card de apoio ao projeto.
-  **Copiar PIX** copia a chave exibida no aplicativo e mostra uma confirmação.
+Download
+Caso prefira testar o aplicativo sem compilar o código-fonte, uma versão executável está disponível no link abaixo:
 
-## Executar
+🔗 https://drive.google.com/file/d/16jGsEj6zVDKCnLmYnKkREHIJldgRO6Sm/view?usp=sharing
 
-1. Abra `ResolucaoValorant.sln` no Visual Studio 2022 com a carga de trabalho
-   **Desenvolvimento para desktop com .NET**; ou execute na pasta do projeto:
+Funcionalidades
+🎮 Dashboard
+Escolha um preset de resolução ou informe uma resolução personalizada.
+Inicie ou pare o monitoramento.
+Acompanhe o estado do Valorant em tempo real.
+Quando o jogo fecha, a resolução original é restaurada automaticamente.
+O monitoramento continua aguardando a próxima partida.
+Ao parar o monitoramento ou sair do aplicativo, a resolução original também é restaurada.
+🖥️ Monitores
+Selecione o monitor utilizado pelo aplicativo.
+Atualize a lista de monitores conectados.
+Página dedicada e separada do Dashboard.
+📐 Perfis de Resolução
+Salve resoluções personalizadas.
+As seis resoluções mais recentes ficam disponíveis no seletor junto aos presets.
+🎯 Miras
+Salve múltiplos perfis de mira.
+Associe nome, código e imagem de referência.
+Carregue, copie ou exclua perfis individualmente.
+Cole imagens diretamente utilizando Ctrl + V.
+Utilize os botões Colar imagem e Remover imagem.
+Após salvar uma mira, o formulário fica pronto para cadastrar outra.
+⚙️ Configurações e Bandeja
+Inicialização automática com o Windows.
+Opção para iniciar minimizado.
+Menu completo na bandeja do sistema.
+Possibilidade de abrir, iniciar/parar monitoramento e sair.
+Ao fechar pelo botão X, escolha entre:
+Manter na bandeja.
+Encerrar completamente o aplicativo.
+🛠️ Dispositivos
+Consulta dispositivos da categoria Monitores.
+Permite solicitar desativação ou reativação manual.
+Requer privilégios de administrador.
+Pode interromper temporariamente a imagem do monitor.
+❤️ Sobre
+Informações do desenvolvedor.
+Informações da versão.
+Área de apoio ao projeto.
+Botão para copiar automaticamente a chave PIX.
+Aviso
+Este aplicativo:
 
-   ```powershell
-   dotnet run --project .\ResolucaoValorant.csproj
-   ```
+✅ Não modifica arquivos do jogo.
 
-2. Na aba **Monitores**, selecione a tela desejada. Use **Atualizar monitores**
-   se ela não aparecer.
-3. No **Dashboard**, selecione um preset ou escolha **Personalizada** e informe
-   largura e altura.
-4. Clique em **Iniciar monitoramento**. As opções atuais são salvas
-   automaticamente; ao detectar o processo do Valorant, o aplicativo aplica a
-   resolução selecionada.
-5. Para guardar uma resolução personalizada, use **Salvar resolução como
-   perfil**. Para guardar códigos de mira, use a aba **Miras**.
+✅ Não injeta DLLs.
 
-Na aba **Miras**, use **Carregar** para editar um perfil existente, **Copiar**
-para copiar seu código e **Excluir** para remover somente aquela mira após a
-confirmação. Para a imagem de referência, copie uma imagem da web ou do computador
-e cole com **Ctrl+V**; a área de prévia também tem os botões **Colar imagem** e
-**Remover imagem**.
+✅ Não lê memória do Valorant.
 
-Na aba **Configurações**, habilite **Iniciar com o Windows** e salve para iniciar
-automaticamente ao entrar no Windows. A opção **Iniciar minimizado na bandeja**
-afeta somente a inicialização do Windows; ao abrir o aplicativo manualmente, a
-janela será exibida. Ao minimizar, o aplicativo fica na bandeja. Ao fechar pelo
-botão **X**, escolha **Manter na bandeja** ou **Sair**. O menu do ícone da
-bandeja também permite abrir, iniciar/parar o monitoramento e sair. As
-configurações ficam em
-`%LOCALAPPDATA%\ResolucaoValorant\settings.json`.
+✅ Não altera o funcionamento do jogo.
 
-O monitor selecionado precisa aceitar a resolução solicitada. A alteração é
-temporária e não muda a resolução persistente do Windows. Enquanto uma partida
-estiver em execução, a resolução escolhida fica aplicada; ao fechar o Valorant,
-a resolução original é restaurada. O monitoramento continua ativo e reaplica a
-resolução escolhida quando o Valorant for iniciado novamente. A resolução
-original também é restaurada ao parar o monitoramento ou sair do aplicativo.
+✅ Apenas monitora a existência do processo do Valorant e altera configurações de exibição do Windows.
 
-Se o aplicativo for encerrado inesperadamente enquanto a resolução estiver
-alterada, abra-o novamente para recuperar a resolução original antes de iniciar
-outro monitoramento.
+Como Executar
+Visual Studio
+Abra o arquivo:
 
-## Configurar resolução ultrawide no Valorant
+ResolucaoValorant.sln
+Utilizando o Visual Studio 2022 com a carga de trabalho:
 
-O Valorant pode não oferecer a resolução ultrawide nativa do monitor na lista.
-Para usar uma resolução personalizada:
+Desenvolvimento para desktop com .NET
+Terminal
+dotnet run --project .\ResolucaoValorant.csproj
+Utilização
+1. Selecionar Monitor
+Na aba Monitores:
 
-1. No Windows, aplique ao monitor uma resolução nativa suportada de **1920 × 1080
-   ou superior**. Não use uma resolução que o monitor não aceite.
-2. No aplicativo, selecione o monitor e a resolução desejada e salve as
-   configurações.
-3. Se necessário, abra **Dispositivos** e use **Desativar dispositivos encontrados**.
-   Essa operação desativa todos os dispositivos presentes na categoria
-   **Monitores**; consulte o alerta e as instruções de recuperação abaixo antes
-   de continuar.
-4. No Valorant, abra **Configurações > Vídeo > Geral** e defina:
-   - **Exibir modo:** Janela em tela cheia.
-   - **Resolução:** Personalizado.
-   - **Monitor:** selecione o monitor desejado.
-   - **Método de proporção de tela:** escolha **Preencher** ou **Letterbox**,
-     conforme prefira preencher a tela ou manter a proporção da imagem.
-5. Clique em **Aplicar** e mantenha essas opções. Inicie o monitoramento no
-   aplicativo antes de abrir o jogo.
+Escolha a tela desejada.
+Utilize Atualizar monitores caso ela não apareça.
+2. Definir Resolução
+No Dashboard:
 
-As opções disponíveis podem variar conforme o monitor e a versão do jogo.
-Desativar dispositivos pode apagar a imagem; não faça isso sem uma forma segura
-de reativá-los.
+Escolha um preset.
+Ou selecione Personalizada.
+Informe largura e altura.
+3. Iniciar Monitoramento
+Clique em:
 
-## Dispositivos de monitor
+Iniciar monitoramento
+Ao detectar o processo do Valorant:
 
-A aba **Dispositivos** permite solicitar ao Windows a desativação dos dispositivos
-presentes na categoria **Monitores**. Essa ação requer confirmação e aprovação do UAC
-(privilégios de administrador). Desativar todos os dispositivos presentes nessa
-categoria pode deixar a tela sem imagem; o aplicativo não os reativa automaticamente. Use **Reativar
-dispositivos registrados** nessa aba para reativar os dispositivos desativados
-por ele. Os identificadores são guardados em
-`%LOCALAPPDATA%\ResolucaoValorant\disabled-monitor-devices.json`.
+A resolução configurada será aplicada.
+Ao fechar o jogo, a resolução original será restaurada.
+4. Salvar Perfis
+Use Salvar resolução como perfil para guardar resoluções.
+Use a aba Miras para gerenciar códigos de mira.
+Gerenciamento de Miras
+Na aba Miras você pode:
 
-Se a tela ficar sem imagem e não for possível abrir o aplicativo, execute o
-comando abaixo em uma janela do PowerShell como administrador para tentar
-reativar os dispositivos registrados:
+Carregar uma mira existente.
+Copiar o código da mira.
+Excluir uma mira.
+Adicionar uma imagem de referência.
+Para inserir uma imagem:
 
-```powershell
+Ctrl + V
+ou utilize:
+
+Colar imagem
+Para remover:
+
+Remover imagem
+Inicialização com o Windows
+Na aba Configurações:
+
+Ative Iniciar com o Windows.
+Salve as configurações.
+Também é possível:
+
+Iniciar minimizado na bandeja
+Ao abrir o aplicativo manualmente, a janela será exibida normalmente.
+
+As configurações ficam armazenadas em:
+
+%LOCALAPPDATA%\ResolucaoValorant\settings.json
+Recuperação de Resolução
+O monitor selecionado precisa aceitar a resolução configurada.
+
+A alteração é temporária e não modifica permanentemente a resolução do Windows.
+
+Se o aplicativo for encerrado inesperadamente enquanto a resolução estiver alterada:
+
+Abra novamente o aplicativo.
+A resolução original será recuperada.
+Inicie um novo monitoramento apenas após a restauração.
+Configuração para Monitores Ultrawide
+O Valorant pode não disponibilizar a resolução ultrawide desejada automaticamente.
+
+Passo 1
+Configure o Windows para uma resolução nativa suportada:
+
+1920 x 1080 ou superior
+Passo 2
+No aplicativo:
+
+Escolha o monitor.
+Selecione a resolução desejada.
+Salve as configurações.
+Passo 3
+Se necessário:
+
+Dispositivos → Desativar dispositivos encontrados
+⚠️ Leia os avisos antes de utilizar esta funcionalidade.
+
+Passo 4
+No Valorant:
+
+Configurações > Vídeo > Geral
+Configure:
+
+Modo de Exibição:
+Janela em Tela Cheia
+Resolução:
+Personalizado
+Monitor:
+Monitor desejado
+Método de Proporção:
+Preencher ou Letterbox
+Passo 5
+Clique em:
+
+Aplicar
+Inicie o monitoramento antes de abrir o jogo.
+
+Dispositivos de Monitor
+A aba Dispositivos permite solicitar ao Windows:
+
+Desativar dispositivos.
+Reativar dispositivos.
+As ações exigem:
+
+Permissão de Administrador (UAC)
+Os dispositivos desativados são armazenados em:
+
+%LOCALAPPDATA%\ResolucaoValorant\disabled-monitor-devices.json
+Caso a tela fique sem imagem, execute o PowerShell como administrador:
+
 Get-Content "$env:LOCALAPPDATA\ResolucaoValorant\disabled-monitor-devices.json" |
   ConvertFrom-Json |
   ForEach-Object { pnputil.exe /enable-device $_.InstanceId }
-```
+Após restaurar:
 
-Depois de confirmar que todos foram reativados, remova o arquivo de estado para
-limpar a lista pendente:
-
-```powershell
 Remove-Item "$env:LOCALAPPDATA\ResolucaoValorant\disabled-monitor-devices.json"
-```
+❤️ Apoie o Projeto
+Gostou do Valorant Resolution Switcher?
+
+As doações ajudam a manter o projeto ativo e a implementar novas funcionalidades.
+
+PIX
+salatielcrist@gmail.com
+Obrigado por apoiar o desenvolvimento do projeto! 🚀
+
+Desenvolvedor
+Desenvolvido por Salatiel Cristian.
+
+Licença
+Este projeto está licenciado sob a licença MIT.
