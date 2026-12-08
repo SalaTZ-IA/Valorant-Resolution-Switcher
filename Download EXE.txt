@@ -1,0 +1,21 @@
+====================================================
+DOWNLOAD DA VERSÃO EXECUTÁVEL
+====================================================
+
+Caso prefira testar o aplicativo sem precisar compilar o código-fonte, uma versão executável está disponível no link abaixo:
+
+https://drive.google.com/file/d/16jGsEj6zVDKCnLmYnKkREHIJldgRO6Sm/view?usp=sharing
+
+====================================================
+IMPORTANTE
+====================================================
+
+O projeto também está disponível com código-fonte completo neste repositório.
+
+O executável disponibilizado no link acima corresponde a uma versão de testes e foi criado para facilitar a avaliação do aplicativo por usuários que não possuem ambiente de desenvolvimento configurado.
+
+Caso encontre algum bug, problema ou tenha sugestões de melhorias, abra uma Issue no GitHub.
+
+Obrigado por testar o projeto!
+
+- Salatiel Cristian
