@@ -193,6 +193,7 @@ Get-Content "$env:LOCALAPPDATA\ResolucaoValorant\disabled-monitor-devices.json" 
 Após restaurar:
 
 Remove-Item "$env:LOCALAPPDATA\ResolucaoValorant\disabled-monitor-devices.json"
+
 ❤️ Apoie o Projeto
 Gostou do Valorant Resolution Switcher?
 
